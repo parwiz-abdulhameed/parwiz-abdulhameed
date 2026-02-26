@@ -1,7 +1,7 @@
 <!-- MODERN PROFIL README - PARWIZ ABDUL HAMEED -->
 <div align="center">
   
-  # 💫 Hi there, I'm Parwiz Abdul Hameed
+  # 💫 Hi there, I'm Parwiz ABDUL HAMEED 
   
   <!-- BEYAZ VE BÜYÜK YAZI - İSTEĞİNİZ GİBİ DÜZENLENDİ -->
   <p align="center">
